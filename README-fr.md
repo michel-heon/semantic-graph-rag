@@ -49,7 +49,7 @@ Composants principaux :
 
 ## Cas d'usage
 
-* Assistants de connaissances académiques (ex : intégration postdoc)
+* Assistants de connaissances académiques
 * Intelligence documentaire en entreprise
 * Exploration de documents réglementaires et juridiques
 * Recherche sémantique sur données structurées et non structurées

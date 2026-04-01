@@ -49,7 +49,7 @@ Core components:
 
 ## Use Cases
 
-* Academic knowledge assistants (e.g., postdoc onboarding)
+* Academic knowledge assistants
 * Enterprise document intelligence
 * Regulatory and legal document exploration
 * Semantic search over structured + unstructured data
