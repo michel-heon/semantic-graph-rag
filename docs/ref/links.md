@@ -1,0 +1,3 @@
+- [GraphRAG - Microsoft](https://microsoft.github.io/graphrag/)
+- [GraphRAG: Unlocking LLM discovery on narrative private data](https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/)
+- [From Local to Global: A Graph RAG Approach to Query-Focused Summarization (arXiv:2404.16130)](https://arxiv.org/pdf/2404.16130)
